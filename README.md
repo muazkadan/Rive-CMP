@@ -384,6 +384,9 @@ LaunchedEffect(rating) {
 
 ## Requirements
 
+> The Compose Multiplatform 1.13 floor starts with the release after 0.6.0. 0.6.0 is built against
+> 1.12, and apps on Compose Multiplatform 1.12 stay on it.
+
 ### Android
 
 - Minimum SDK: 24
@@ -414,6 +417,7 @@ LaunchedEffect(rating) {
 
 - macOS arm64 only
 - JDK 11+
+- Compose Multiplatform: 1.13+
 
 ## Building
 
