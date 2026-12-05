@@ -15,7 +15,7 @@ concurrency:
 jobs:
   jvm-tests:
     # The shipped desktop runtime is macOS arm64 only, so the tests need an arm64 Mac.
-    runs-on: macos-14
+    runs-on: macos-latest
     timeout-minutes: 30
 
     steps:

@@ -384,12 +384,15 @@ LaunchedEffect(rating) {
 
 ## Requirements
 
+> The Compose Multiplatform 1.13 floor starts with the release after 0.6.0. 0.6.0 is built against
+> 1.12, and apps on Compose Multiplatform 1.12 stay on it.
+
 ### Android
 
 - Minimum SDK: 24
 - Compile/Target SDK: 37
 - Kotlin: 2.4+
-- Compose Multiplatform: 1.12+
+- Compose Multiplatform: 1.13+
 - AGP: 9.3.2+ (Gradle 9.7+)
 
 > Kotlin 2.4+ is a hard floor, not a recommendation: the published artifacts are built with
@@ -398,13 +401,15 @@ LaunchedEffect(rating) {
 ### iOS
 
 - Minimum iOS: 14.0
+- Compose Multiplatform: 1.13+ (the iOS view's interop properties changed in 1.13, and a klib built
+  against one version cannot call the other's)
 - Xcode: 26.3+ (required by the Kotlin 2.4 toolchain)
 - Swift: 5.9+
 - Apple Silicon required for simulator builds (see the `iosX64` note above)
 
 ### Web (JS/Wasm)
 
-- Compose Multiplatform: 1.12+
+- Compose Multiplatform: 1.13+
 - Kotlin/JS with IR compiler
 - Browser environment
 
@@ -412,6 +417,7 @@ LaunchedEffect(rating) {
 
 - macOS arm64 only
 - JDK 11+
+- Compose Multiplatform: 1.13+
 
 ## Building
 
