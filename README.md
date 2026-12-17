@@ -391,7 +391,8 @@ LaunchedEffect(rating) {
 ### Android
 
 - Minimum SDK: 24
-- Compile/Target SDK: 37
+- Compile SDK: 37.1+ (required by Compose Multiplatform 1.13)
+- Target SDK: 37
 - Kotlin: 2.4+
 - Compose Multiplatform: 1.13+
 - AGP: 9.3.2+ (Gradle 9.7+)

@@ -1,0 +1,35 @@
+name: Android build
+
+# Builds the Android sample, and the library with it, on every PR and push to main. The JVM
+# tests don't touch the Android target, so a dependency that needs a newer compileSdk, for
+# example, would otherwise go unnoticed until a release.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Build the Android sample
+        run: ./gradlew :androidSample:assembleDebug
