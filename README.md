@@ -64,7 +64,7 @@ Add the dependency to your `build.gradle.kts`:
 
 ```kotlin
 commonMain.dependencies {
-    implementation("dev.muazkadan:rive-cmp:0.6.0")
+    implementation("dev.muazkadan:rive-cmp:0.7.0")
 }
 ```
 
@@ -72,7 +72,7 @@ commonMain.dependencies {
 
 ```kotlin
 dependencies {
-    implementation("dev.muazkadan:rive-cmp:0.6.0")
+    implementation("dev.muazkadan:rive-cmp:0.7.0")
 }
 ```
 
@@ -82,7 +82,7 @@ Add to your `libs.versions.toml`:
 
 ```toml
 [versions]
-rive-cmp = "0.6.0"
+rive-cmp = "0.7.0"
 
 [libraries]
 rive-cmp = { module = "dev.muazkadan:rive-cmp", version.ref = "rive-cmp" }
@@ -385,8 +385,8 @@ LaunchedEffect(rating) {
 
 ## Requirements
 
-> The Compose Multiplatform 1.13 floor starts with the release after 0.6.0. 0.6.0 is built against
-> 1.12, and apps on Compose Multiplatform 1.12 stay on it.
+> Compose Multiplatform 1.13 is required as of 0.7.0. Apps on Compose Multiplatform 1.12 should stay
+> on 0.6.0, which is built against it.
 
 ### Android
 
